@@ -28,6 +28,31 @@ export default function IntroPage() {
             <main className={styles.main}>
                 <div className="container">
 
+                    {/* 해커톤 소개 영상 */}
+                    <section className={styles.videoSection} aria-labelledby="hackathon-video-title">
+                        <div className={styles.videoHead}>
+                            <span className={styles.videoBadge}>열매똑똑 해커톤 2026</span>
+                            <h2 id="hackathon-video-title" className={styles.videoTitle}>현장의 필요로, 사회복지사가 직접 만들었습니다</h2>
+                            <p className={styles.videoDesc}>해커톤을 연 이유부터 진행 과정, 80개의 결과물과 수상작까지 96초에 담았습니다.</p>
+                        </div>
+                        <div className={styles.videoFrame}>
+                            <video
+                                className={styles.video}
+                                src="/videos/hackathon-story.mp4"
+                                poster="/videos/hackathon-story-poster.jpg"
+                                controls
+                                autoPlay
+                                muted
+                                playsInline
+                                preload="metadata"
+                            >
+                                열매똑똑 해커톤 소개 영상입니다. 브라우저가 영상 재생을 지원하지 않습니다.
+                            </video>
+                        </div>
+                        <p className={styles.videoNote}>소리는 꺼진 채로 재생됩니다. 배경음악은 영상의 소리 버튼을 눌러 켜 주세요.</p>
+                        <a href="/apps" className={styles.videoCta}>🏆 결과물 아카이브 보러가기 →</a>
+                    </section>
+
                     {/* 사업 소개 */}
                     <ScrollReveal delay={50}>
                         <section className={styles.section}>

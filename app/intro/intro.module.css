@@ -514,3 +514,109 @@
         font-size: 1.4rem;
     }
 }
+/* 해커톤 소개 영상 */
+.videoSection {
+    margin-bottom: 6rem;
+    max-width: 1040px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.videoHead {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.videoBadge {
+    display: inline-block;
+    background: #FDE80B;
+    color: #111111;
+    font-size: 0.85rem;
+    font-weight: 800;
+    padding: 0.35rem 0.9rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 1rem;
+}
+
+.videoTitle {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    color: var(--color-text-primary);
+    margin: 0 0 0.6rem;
+    word-break: keep-all;
+}
+
+.videoDesc {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    margin: 0;
+    word-break: keep-all;
+}
+
+.videoFrame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #111111;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #111111;
+}
+
+.videoNote {
+    margin: 0.85rem 0 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--color-text-tertiary);
+}
+
+.videoCta {
+    display: table;
+    margin: 1.5rem auto 0;
+    padding: 0.85rem 1.75rem;
+    background: #111111;
+    color: #FDE80B;
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 9999px;
+    transition: transform 0.2s ease;
+}
+
+.videoCta:hover {
+    transform: translateY(-2px);
+}
+
+.videoCta:focus-visible {
+    outline: 3px solid #FDE80B;
+    outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+    .videoSection {
+        margin-bottom: 4rem;
+    }
+    .videoTitle {
+        font-size: 1.4rem;
+    }
+    .videoDesc {
+        font-size: 0.95rem;
+    }
+    .videoFrame {
+        border-radius: 0.6rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .phrase {
+        white-space: normal;
+    }
+}
